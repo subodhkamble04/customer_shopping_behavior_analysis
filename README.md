@@ -73,7 +73,7 @@ An interactive Power BI dashboard was developed to visualize:
 * Subscription and discount impact
 
 📷 **Dashboard Preview:**
-(Add your dashboard screenshot here)
+![Dashboard](dashboard.jpg)
 
 ---
 
